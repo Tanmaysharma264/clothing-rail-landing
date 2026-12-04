@@ -69,7 +69,7 @@ Open Vercel → **Logs** and look for the message:
 ## Good to know
 - **Item pictures** are the small JPGs in `public/order-thumbs/<product-id>.jpg`, shown from your GitHub repo (`PICTURE_BASE` at the top of `Code.gs`), so they keep working even if you rename your Vercel domain. New orders get their picture automatically from the product id. `setup` also fills in pictures for older orders using the product names (`PRODUCT_IDS` in `Code.gs`). After adding or changing a product, run `python3 scripts/make-order-thumbs.py` (needs `pip install pillow`), push, and add the product's name to `PRODUCT_IDS` if you want old rows to get a picture too.
 - **Prices** are in `src/config/store.ts` (`PRICES`). The server always uses these, never what the browser sends.
-- **Deadline:** orders close at the end of 20 Nov 2026 IST (`DEADLINE` in the same file). After that the Shop button is disabled and the server refuses orders.
+- **Deadline:** orders close at the end of 10 Dec 2026 IST (`DEADLINE` in the same file). After that the Shop button is disabled and the server refuses orders.
 - **Your UPI ID** is in `src/config/upi.ts`, and the QR image is `public/payment/gpay-qr.png`.
 - **Spam protection:** one mobile number can place at most 3 orders in 10 minutes, and a hidden field catches simple bots.
 - **Google limits:** Apps Script and Drive have daily limits, far above what a few hundred orders need.

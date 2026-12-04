@@ -1,7 +1,7 @@
 // Store-wide settings shared by the page, the order panel and the order API.
 
-/** Orders close at the end of 20 November 2026 (India time, IST). */
-export const DEADLINE = "2026-11-20T23:59:59+05:30";
+/** Orders close at the end of 10 December 2026 (India time, IST). */
+export const DEADLINE = "2026-12-10T23:59:59+05:30";
 
 /** Price in rupees per product type. */
 export const PRICES = { tee: 599, hoodie: 799 } as const;
