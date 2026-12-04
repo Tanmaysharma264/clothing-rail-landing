@@ -2,9 +2,10 @@
 
 import ClothingRailHero from "@/components/ui/product-rail-gallery";
 import { OrderPanel } from "@/components/order-panel";
+import { SizeChart } from "@/components/size-chart";
 import { PLACEHOLDER_ITEMS } from "@/data/placeholder-items";
 
-/** The clothing rail with the Shop / order panel inside each product's detail view. */
+/** The clothing rail with the size chart and Shop / order panel inside each product's detail view. */
 export function StoreRail() {
   return (
     <ClothingRailHero
@@ -13,7 +14,12 @@ export function StoreRail() {
       showCaption={false}
       autoplay
       className="bg-transparent! [&>[data-backdrop]]:hidden"
-      renderDetail={(item) => <OrderPanel key={item.id} item={item} />}
+      renderDetail={(item) => (
+        <>
+          <SizeChart kind={item.kind === "hoodie" ? "hoodie" : "tee"} />
+          <OrderPanel key={item.id} item={item} />
+        </>
+      )}
     />
   );
 }
