@@ -3,7 +3,7 @@
 import * as React from "react";
 
 type Props = {
-  /** Deadline as an ISO date with a time zone, e.g. "2026-12-10T23:59:59+05:30". */
+  /** Deadline as an ISO date with a time zone, e.g. "2026-12-20T23:59:59+05:30". */
   to: string;
   label?: string;
   /** Shown instead of `label` once the deadline has passed. */
